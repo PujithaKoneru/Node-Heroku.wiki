@@ -12,7 +12,8 @@ heroku addons:create mongolab
 
 Database - MongoDB
 
-https://user-images.githubusercontent.com/49818828/76046608-35d00a80-5f15-11ea-9a1d-96ad18f0125a.png
+<img width="771" alt="Screen Shot 3- n1" src="https://user-images.githubusercontent.com/49818828/76046951-24d3c900-5f16-11ea-85b1-0d48e23e41e3.png">
+
 
 
 
